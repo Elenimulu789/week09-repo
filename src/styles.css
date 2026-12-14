@@ -1,0 +1,59 @@
+:root{font-family:system-ui,sans-serif;color:#162726;background:#f2f5f3;font-synthesis:none;--green:#075749;--line:#d3dfda}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#0c3130;color:#fff}
+.mast,main{max-width:1220px;margin:auto;padding-inline:clamp(14px,4vw,46px)}
+.mast{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mast a{color:#e0f4eb;font-size:.86rem}
+.brand,.heading h2,button,.saving span{display:flex;align-items:center;gap:8px}
+.brand{font-weight:750}
+.intro{padding-block:clamp(25px,5vw,54px) 28px;display:flex;align-items:end;justify-content:space-between;gap:15px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.04;letter-spacing:-.055em;margin-block:7px 12px}
+h2{font-size:1.18rem}
+p,small,.heading>span{color:#47615b}
+p{line-height:1.5}
+.eyebrow{font-size:.73rem;letter-spacing:.12em;font-weight:800;color:var(--green)}
+button{background:#fff;border:1px solid #9ab5aa;border-radius:8px;padding:10px 13px;color:var(--green);font:inherit;font-size:.86rem;font-weight:750;cursor:pointer;flex:none}
+button:hover{background:#e8f5ef}
+.metrics,.dashboard,.fields{display:grid;gap:14px}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
+.metrics>div,.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:clamp(14px,2vw,23px);min-width:0}
+.metrics span{font-size:.86rem;font-weight:650}
+.metrics strong{display:block;font-size:clamp(1.12rem,2.6vw,2.15rem);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;margin-block:5px}
+.metrics .saving{background:#dff8eb;color:#10493d}
+.dashboard{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:16px}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}
+.heading>span,.legend{font-size:.8rem}
+.option{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:9px;cursor:pointer;font-size:.9rem}
+.option small,th small{display:block;line-height:1.4;margin-top:3px}
+.option input{appearance:none;flex:none;width:39px;height:22px;border:1px solid #718f85;border-radius:99px;background:#dce7e2;margin:0;cursor:pointer}
+.option input::before{content:"";display:block;width:16px;height:16px;background:#fff;border:1px solid #718f85;border-radius:50%;margin:1px}
+.option input:checked{background:#075749}
+.option input:checked::before{transform:translateX(17px)}
+.panel button{margin-top:14px}
+.legend{display:flex;gap:14px;color:#47615b;margin:17px 0}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:#9babbd;margin-right:5px}
+.legend span+span::before,.optimized{background:#16836d}
+.group{margin-bottom:15px;font-size:.86rem}
+.bar-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(82px,auto);gap:8px;align-items:center;text-align:right;margin-top:4px;font-variant-numeric:tabular-nums}
+.track{background:#eff3f1;height:10px;border-radius:5px;overflow:hidden}
+.track div{height:100%;border-radius:5px;transition:width .18s ease}
+.baseline{background:#9babbd}
+details.panel{margin-bottom:16px}
+summary{font-weight:750;cursor:pointer}
+details p{margin-block:9px 14px;font-size:.9rem}
+.fields{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fields label{font-size:.82rem;display:grid;gap:4px;align-content:start}
+.fields input{width:100%;border:1px solid #9ab5aa;border-radius:6px;padding:8px;font:inherit;color:inherit}
+.table-wrap{overflow:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;min-width:280px;font-size:.86rem}
+th,td{padding:9px 5px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;font-variant-numeric:tabular-nums}
+th:first-child{text-align:left}
+tbody th{font-weight:650}
+tfoot{background:#e7f5ef}
+footer{font-size:.83rem;color:#47615b;padding-block:18px}
+a{color:var(--green)}
+:focus-visible{outline:3px solid #19856f;outline-offset:2px}
+@media(max-width:760px){.dashboard{grid-template-columns:1fr}.intro{align-items:start;flex-direction:column}.metrics,.fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
